@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>IOKitPersonalities</key>
+	<dict>
+		<key>NVRAM</key>
+		<dict>
+			<key>IOClass</key>
+			<string>IOEFINVRAM</string>
+			<key>IOProviderClass</key>
+			<string>IOEFIRuntimeSupport</string>
+		</dict>
+	</dict>
+	<key>OSBundleLibraries</key>
+	<dict>
+		<key>org.puredarwin.iokit.IOEFIRuntimeSupport</key>
+		<string>1.0</string>
+	</dict>
+</dict>
+</plist>

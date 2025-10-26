@@ -1,0 +1,603 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7E5EE1502EADFEB3006AF949 /* IOEFIRuntimeSupport.h in Headers */ = {isa = PBXBuildFile; fileRef = 7E5EE14F2EADFEB3006AF949 /* IOEFIRuntimeSupport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7E5EE1522EADFEB3006AF949 /* IOEFIRuntimeSupport.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7E5EE1512EADFEB3006AF949 /* IOEFIRuntimeSupport.cpp */; };
+		7E5EE1632EAE026C006AF949 /* PDEFIRuntime.h in Headers */ = {isa = PBXBuildFile; fileRef = 7E5EE1622EAE026C006AF949 /* PDEFIRuntime.h */; };
+		7E5EE1652EAE026C006AF949 /* PDEFIRuntime.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7E5EE1642EAE026C006AF949 /* PDEFIRuntime.cpp */; };
+		7E5EE16B2EAE02C0006AF949 /* IOEFITypes.h in Headers */ = {isa = PBXBuildFile; fileRef = 7E5EE16A2EAE02C0006AF949 /* IOEFITypes.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7E67D65F2EAEDAC800436860 /* IOEFINVRAM.h in Headers */ = {isa = PBXBuildFile; fileRef = 7E67D65E2EAEDAC800436860 /* IOEFINVRAM.h */; };
+		7E67D6612EAEDAC900436860 /* IOEFINVRAM.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7E67D6602EAEDAC900436860 /* IOEFINVRAM.cpp */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		7E5EE14C2EADFEB3006AF949 /* IOEFIRuntimeSupport.kext */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IOEFIRuntimeSupport.kext; sourceTree = BUILT_PRODUCTS_DIR; };
+		7E5EE14F2EADFEB3006AF949 /* IOEFIRuntimeSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = IOEFIRuntimeSupport.h; sourceTree = "<group>"; };
+		7E5EE1512EADFEB3006AF949 /* IOEFIRuntimeSupport.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = IOEFIRuntimeSupport.cpp; sourceTree = "<group>"; };
+		7E5EE1532EADFEB3006AF949 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7E5EE1602EAE026C006AF949 /* PDEFIRuntime.kext */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PDEFIRuntime.kext; sourceTree = BUILT_PRODUCTS_DIR; };
+		7E5EE1622EAE026C006AF949 /* PDEFIRuntime.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PDEFIRuntime.h; sourceTree = "<group>"; };
+		7E5EE1642EAE026C006AF949 /* PDEFIRuntime.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = PDEFIRuntime.cpp; sourceTree = "<group>"; };
+		7E5EE1662EAE026C006AF949 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7E5EE16A2EAE02C0006AF949 /* IOEFITypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = IOEFITypes.h; sourceTree = "<group>"; };
+		7E67D65C2EAEDAC800436860 /* IOEFINVRAM.kext */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IOEFINVRAM.kext; sourceTree = BUILT_PRODUCTS_DIR; };
+		7E67D65E2EAEDAC800436860 /* IOEFINVRAM.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = IOEFINVRAM.h; sourceTree = "<group>"; };
+		7E67D6602EAEDAC900436860 /* IOEFINVRAM.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = IOEFINVRAM.cpp; sourceTree = "<group>"; };
+		7E67D6622EAEDAC900436860 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7E68A8AB2EB04F160017F989 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7E68A8AC2EB04F9C0017F989 /* LICENSE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = LICENSE.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7E5EE1492EADFEB3006AF949 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E5EE15D2EAE026C006AF949 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E67D6592EAEDAC800436860 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7E5EE1422EADFEB3006AF949 = {
+			isa = PBXGroup;
+			children = (
+				7E68A8AC2EB04F9C0017F989 /* LICENSE.md */,
+				7E68A8AB2EB04F160017F989 /* README.md */,
+				7E5EE14E2EADFEB3006AF949 /* IOEFIRuntimeSupport */,
+				7E5EE1612EAE026C006AF949 /* PDEFIRuntime */,
+				7E67D65D2EAEDAC800436860 /* IOEFINVRAM */,
+				7E5EE14D2EADFEB3006AF949 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7E5EE14D2EADFEB3006AF949 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7E5EE14C2EADFEB3006AF949 /* IOEFIRuntimeSupport.kext */,
+				7E5EE1602EAE026C006AF949 /* PDEFIRuntime.kext */,
+				7E67D65C2EAEDAC800436860 /* IOEFINVRAM.kext */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7E5EE14E2EADFEB3006AF949 /* IOEFIRuntimeSupport */ = {
+			isa = PBXGroup;
+			children = (
+				7E5EE1592EAE006D006AF949 /* IOKit */,
+				7E5EE1512EADFEB3006AF949 /* IOEFIRuntimeSupport.cpp */,
+				7E5EE1532EADFEB3006AF949 /* Info.plist */,
+			);
+			path = IOEFIRuntimeSupport;
+			sourceTree = "<group>";
+		};
+		7E5EE1592EAE006D006AF949 /* IOKit */ = {
+			isa = PBXGroup;
+			children = (
+				7E5EE15A2EAE0073006AF949 /* efi */,
+			);
+			path = IOKit;
+			sourceTree = "<group>";
+		};
+		7E5EE15A2EAE0073006AF949 /* efi */ = {
+			isa = PBXGroup;
+			children = (
+				7E5EE14F2EADFEB3006AF949 /* IOEFIRuntimeSupport.h */,
+				7E5EE16A2EAE02C0006AF949 /* IOEFITypes.h */,
+			);
+			path = efi;
+			sourceTree = "<group>";
+		};
+		7E5EE1612EAE026C006AF949 /* PDEFIRuntime */ = {
+			isa = PBXGroup;
+			children = (
+				7E5EE1622EAE026C006AF949 /* PDEFIRuntime.h */,
+				7E5EE1642EAE026C006AF949 /* PDEFIRuntime.cpp */,
+				7E5EE1662EAE026C006AF949 /* Info.plist */,
+			);
+			path = PDEFIRuntime;
+			sourceTree = "<group>";
+		};
+		7E67D65D2EAEDAC800436860 /* IOEFINVRAM */ = {
+			isa = PBXGroup;
+			children = (
+				7E67D65E2EAEDAC800436860 /* IOEFINVRAM.h */,
+				7E67D6602EAEDAC900436860 /* IOEFINVRAM.cpp */,
+				7E67D6622EAEDAC900436860 /* Info.plist */,
+			);
+			path = IOEFINVRAM;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		7E5EE1472EADFEB3006AF949 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E5EE1502EADFEB3006AF949 /* IOEFIRuntimeSupport.h in Headers */,
+				7E5EE16B2EAE02C0006AF949 /* IOEFITypes.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E5EE15B2EAE026C006AF949 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E5EE1632EAE026C006AF949 /* PDEFIRuntime.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E67D6572EAEDAC800436860 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E67D65F2EAEDAC800436860 /* IOEFINVRAM.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		7E5EE14B2EADFEB3006AF949 /* IOEFIRuntimeSupport */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7E5EE1562EADFEB3006AF949 /* Build configuration list for PBXNativeTarget "IOEFIRuntimeSupport" */;
+			buildPhases = (
+				7E5EE1472EADFEB3006AF949 /* Headers */,
+				7E5EE1482EADFEB3006AF949 /* Sources */,
+				7E5EE1492EADFEB3006AF949 /* Frameworks */,
+				7E5EE14A2EADFEB3006AF949 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IOEFIRuntimeSupport;
+			productName = IOEFIRuntimeSupport;
+			productReference = 7E5EE14C2EADFEB3006AF949 /* IOEFIRuntimeSupport.kext */;
+			productType = "com.apple.product-type.kernel-extension";
+		};
+		7E5EE15F2EAE026C006AF949 /* PDEFIRuntime */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7E5EE1672EAE026C006AF949 /* Build configuration list for PBXNativeTarget "PDEFIRuntime" */;
+			buildPhases = (
+				7E5EE15B2EAE026C006AF949 /* Headers */,
+				7E5EE15C2EAE026C006AF949 /* Sources */,
+				7E5EE15D2EAE026C006AF949 /* Frameworks */,
+				7E5EE15E2EAE026C006AF949 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PDEFIRuntime;
+			productName = PDEFIRuntime;
+			productReference = 7E5EE1602EAE026C006AF949 /* PDEFIRuntime.kext */;
+			productType = "com.apple.product-type.kernel-extension";
+		};
+		7E67D65B2EAEDAC800436860 /* IOEFINVRAM */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7E67D6652EAEDAC900436860 /* Build configuration list for PBXNativeTarget "IOEFINVRAM" */;
+			buildPhases = (
+				7E67D6572EAEDAC800436860 /* Headers */,
+				7E67D6582EAEDAC800436860 /* Sources */,
+				7E67D6592EAEDAC800436860 /* Frameworks */,
+				7E67D65A2EAEDAC800436860 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IOEFINVRAM;
+			productName = IOEFINVRAM;
+			productReference = 7E67D65C2EAEDAC800436860 /* IOEFINVRAM.kext */;
+			productType = "com.apple.product-type.kernel-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7E5EE1432EADFEB3006AF949 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					7E5EE14B2EADFEB3006AF949 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					7E5EE15F2EAE026C006AF949 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					7E67D65B2EAEDAC800436860 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = 7E5EE1462EADFEB3006AF949 /* Build configuration list for PBXProject "IOEFIRuntimeSupport" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7E5EE1422EADFEB3006AF949;
+			productRefGroup = 7E5EE14D2EADFEB3006AF949 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7E5EE14B2EADFEB3006AF949 /* IOEFIRuntimeSupport */,
+				7E5EE15F2EAE026C006AF949 /* PDEFIRuntime */,
+				7E67D65B2EAEDAC800436860 /* IOEFINVRAM */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7E5EE14A2EADFEB3006AF949 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E5EE15E2EAE026C006AF949 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E67D65A2EAEDAC800436860 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7E5EE1482EADFEB3006AF949 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E5EE1522EADFEB3006AF949 /* IOEFIRuntimeSupport.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E5EE15C2EAE026C006AF949 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E5EE1652EAE026C006AF949 /* PDEFIRuntime.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E67D6582EAEDAC800436860 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E67D6612EAEDAC900436860 /* IOEFINVRAM.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		7E5EE1542EADFEB3006AF949 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SYSTEM_HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/IOEFIRuntimeSupport";
+			};
+			name = Debug;
+		};
+		7E5EE1552EADFEB3006AF949 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SYSTEM_HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/IOEFIRuntimeSupport";
+			};
+			name = Release;
+		};
+		7E5EE1572EADFEB3006AF949 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1.0.0d1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IOEFIRuntimeSupport/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				KEXT_FAMILY_NAME = IOKit/efi;
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				MARKETING_VERSION = 1.0;
+				MODULE_NAME = org.puredarwin.driver.IOEFIRuntimeSupport;
+				MODULE_VERSION = 1.0.0d1;
+				PRODUCT_BUNDLE_IDENTIFIER = org.puredarwin.iokit.IOEFIRuntimeSupport;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				RUN_CLANG_STATIC_ANALYZER = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				WRAPPER_EXTENSION = kext;
+			};
+			name = Debug;
+		};
+		7E5EE1582EADFEB3006AF949 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1.0.0d1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IOEFIRuntimeSupport/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				KEXT_FAMILY_NAME = IOKit/efi;
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				MARKETING_VERSION = 1.0;
+				MODULE_NAME = org.puredarwin.driver.IOEFIRuntimeSupport;
+				MODULE_VERSION = 1.0.0d1;
+				PRODUCT_BUNDLE_IDENTIFIER = org.puredarwin.iokit.IOEFIRuntimeSupport;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				RUN_CLANG_STATIC_ANALYZER = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				WRAPPER_EXTENSION = kext;
+			};
+			name = Release;
+		};
+		7E5EE1682EAE026C006AF949 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1.0.0d1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PDEFIRuntime/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				MARKETING_VERSION = 1.0;
+				MODULE_NAME = org.puredarwin.driver.PDEFIRuntime;
+				MODULE_VERSION = 1.0.0d1;
+				PRODUCT_BUNDLE_IDENTIFIER = org.puredarwin.driver.PDEFIRuntime;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				RUN_CLANG_STATIC_ANALYZER = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				WRAPPER_EXTENSION = kext;
+			};
+			name = Debug;
+		};
+		7E5EE1692EAE026C006AF949 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1.0.0d1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PDEFIRuntime/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				MARKETING_VERSION = 1.0;
+				MODULE_NAME = org.puredarwin.driver.PDEFIRuntime;
+				MODULE_VERSION = 1.0.0d1;
+				PRODUCT_BUNDLE_IDENTIFIER = org.puredarwin.driver.PDEFIRuntime;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				RUN_CLANG_STATIC_ANALYZER = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				WRAPPER_EXTENSION = kext;
+			};
+			name = Release;
+		};
+		7E67D6632EAEDAC900436860 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1.0.0d1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IOEFINVRAM/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(DEFAULT_KEXT_INSTALL_PATH)/IOEFIRuntimeSupport.kext/PlugIns/";
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				MARKETING_VERSION = 1.0;
+				MODULE_NAME = org.puredarwin.driver.IOEFINVRAM;
+				MODULE_VERSION = 1.0.0d1;
+				PRODUCT_BUNDLE_IDENTIFIER = org.puredarwin.driver.IOEFINVRAM;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				RUN_CLANG_STATIC_ANALYZER = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				WRAPPER_EXTENSION = kext;
+			};
+			name = Debug;
+		};
+		7E67D6642EAEDAC900436860 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1.0.0d1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IOEFINVRAM/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(DEFAULT_KEXT_INSTALL_PATH)/IOEFIRuntimeSupport.kext/PlugIns/";
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				MARKETING_VERSION = 1.0;
+				MODULE_NAME = org.puredarwin.driver.IOEFINVRAM;
+				MODULE_VERSION = 1.0.0d1;
+				PRODUCT_BUNDLE_IDENTIFIER = org.puredarwin.driver.IOEFINVRAM;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				RUN_CLANG_STATIC_ANALYZER = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				WRAPPER_EXTENSION = kext;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7E5EE1462EADFEB3006AF949 /* Build configuration list for PBXProject "IOEFIRuntimeSupport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7E5EE1542EADFEB3006AF949 /* Debug */,
+				7E5EE1552EADFEB3006AF949 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7E5EE1562EADFEB3006AF949 /* Build configuration list for PBXNativeTarget "IOEFIRuntimeSupport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7E5EE1572EADFEB3006AF949 /* Debug */,
+				7E5EE1582EADFEB3006AF949 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7E5EE1672EAE026C006AF949 /* Build configuration list for PBXNativeTarget "PDEFIRuntime" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7E5EE1682EAE026C006AF949 /* Debug */,
+				7E5EE1692EAE026C006AF949 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7E67D6652EAEDAC900436860 /* Build configuration list for PBXNativeTarget "IOEFINVRAM" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7E67D6632EAEDAC900436860 /* Debug */,
+				7E67D6642EAEDAC900436860 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7E5EE1432EADFEB3006AF949 /* Project object */;
+}
